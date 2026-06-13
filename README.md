@@ -1,1 +1,1 @@
-# Ai-learning-material--recommender-
+#The AI Learning Material Recommender System is an intelligent platform designed to recommend suitable learning resources to students based on their interests, learning level, and performance. The system uses Artificial Intelligence and Machine Learning algorithms to analyze user preferences and provide personalized study materials such as notes, videos, tutorials, articles, quizzes, and online courses
